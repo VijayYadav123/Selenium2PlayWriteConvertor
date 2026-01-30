@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Selenium ➔ Playwright | B.L.A.S.T.</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Fira+Code&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <header>
+        <h1>B.L.A.S.T.</h1>
+        <div style="font-size: 0.8rem; letter-spacing: 2px; color: #666; font-weight: 800; text-transform: uppercase;">
+            Java ➔ Playwright AI
+        </div>
+    </header>
+
+    <main>
+        <div class="editor-container">
+            <div class="editor-header">
+                <span>Input</span>
+                <span style="color: var(--accent-secondary)">Selenium Java</span>
+            </div>
+            <textarea id="java-code" spellcheck="false" placeholder="// Paste your Selenium Java code here...
+driver.get(&quot;https://google.com&quot;);
+driver.findElement(By.id(&quot;search&quot;)).sendKeys(&quot;Playwright&quot;);"></textarea>
+        </div>
+
+        <div class="controls">
+            <div class="toggle-container">
+                <input type="checkbox" id="use-ai" checked>
+                <label for="use-ai"
+                    style="font-size: 0.7rem; font-weight: 700; color: #888; margin-left: 8px; cursor: pointer;">USE
+                    AI</label>
+            </div>
+            <button id="convert-btn">🚀</button>
+        </div>
+
+        <div class="editor-container">
+            <div class="editor-header">
+                <span>Output</span>
+                <span style="color: var(--accent)">Playwright TS</span>
+            </div>
+            <textarea id="ts-code" readonly spellcheck="false"
+                placeholder="// Converted code will appear here..."></textarea>
+        </div>
+    </main>
+
+    <div class="logs-section">
+        <div class="logs-title">System Execution Logs</div>
+        <div class="logs-content" id="logs">
+            <div>> System Ready. Waiting for input...</div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
